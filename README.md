@@ -1,14 +1,14 @@
 # Instale o python e suas dependências:
 
-#abra o CMD, e digite: 
+abra o CMD, e digite: 
 winget install Python.Python.3.12
 
-#Depois instale as dependências para rodas o projeto, no CMD digite:
+Depois instale as dependências para rodas o projeto, no CMD digite:
 
 pip install -r requirements.txt 
 
 # Execute a app:
-#Vá até a pasta do seu projeto pelo cmd, usando comando "cd", na pasta do projeto, utilize:
+Vá até a pasta do seu projeto pelo cmd, usando comando "cd", na pasta do projeto, utilize:
 
 streamlit run assistente_python.py
 
