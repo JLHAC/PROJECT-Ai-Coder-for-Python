@@ -12,13 +12,13 @@ pip install -r requirements.txt
 
 streamlit run assistente_python.py
 
-#Use para seu aprendizado;.
+Use para seu aprendizado;.
 
 # Exemplos de uso do assistente:
 
-# Como crio um hello world em Python?
-# Qual a sintaxe de um loop em Python?
-# Como eu uso a função map em Python? Me dê um exemplo com lambda.
+Como crio um hello world em Python?
+Qual a sintaxe de um loop em Python?
+Como eu uso a função map em Python? Me dê um exemplo com lambda.
 
 By 
 JC
