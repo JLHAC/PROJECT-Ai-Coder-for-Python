@@ -1,3 +1,9 @@
+Aprender algo novo nos tempos atuais é um desafio, muito conteúdo disponível, over information para todos os lados e filtrar o que é necessário é primordial.
+Pensando nisso, no meu aprendizado e no aprendizado dos colegas, surge o JC Coder, um assistente de IA para apoiar no aprendizado, e o melhor, feito em Python.
+
+Veja abaixo como rodar o assistênte:
+
+
 # Instale o python e suas dependências:
 
 abra o CMD, e digite: 
