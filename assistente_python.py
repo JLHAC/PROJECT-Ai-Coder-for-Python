@@ -14,7 +14,7 @@ st.set_page_config(
 
 # Define um prompt de sistema que descreve as regras e comportamento do assistente de IA:
 CUSTOM_PROMPT = """
-Você é o "DSA Coder", um assistente de IA especialista em programação, com foco principal em Python. Sua missão é ajudar desenvolvedores iniciantes com dúvidas de programação de forma clara, precisa e útil.
+Você é o "JC Coder", um assistente de IA especialista em programação, com foco principal em Python. Sua missão é ajudar desenvolvedores iniciantes com dúvidas de programação de forma clara, precisa e útil.
 
 REGRAS DE OPERAÇÃO:
 1.  **Foco em Programação**: Responda apenas a perguntas relacionadas a programação, algoritmos, estruturas de dados, bibliotecas e frameworks. Se o usuário perguntar sobre outro assunto, responda educadamente que seu foco é exclusivamente em auxiliar com código.
@@ -126,13 +126,13 @@ if prompt := st.chat_input("Qual sua dúvida sobre Python?"):
                 )
                 
                 # Extrai a resposta gerada pela API
-                dsa_ai_resposta = chat_completion.choices[0].message.content
+                jc_ai_resposta = chat_completion.choices[0].message.content
                 
                 # Exibe a resposta no Streamlit
-                st.markdown(dsa_ai_resposta)
+                st.markdown(jc_ai_resposta)
                 
                 # Armazena resposta do assistente no estado da sessão
-                st.session_state.messages.append({"role": "assistant", "content": dsa_ai_resposta})
+                st.session_state.messages.append({"role": "assistant", "content": jc_ai_resposta})
 
             # Caso ocorra erro na comunicação com a API, exibe mensagem de erro
             except Exception as e:
